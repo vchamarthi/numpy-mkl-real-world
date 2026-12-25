@@ -1,0 +1,1126 @@
+{
+ "machine": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "cores_used": 1,
+  "system": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+  "load_at_start": 1.16,
+  "date": "2026-12-25"
+ },
+ "runs": [
+  {
+   "round": 1,
+   "job": "webb_image",
+   "setup": "intel",
+   "whole_run": 1.1533087810003053,
+   "seconds": {
+    "read files": 0.021995532999881107,
+    "analysis": 0.6269806730001619
+   },
+   "answer": {
+    "f770w, brightest pixel after matching": 409.9654906340919,
+    "f1000w, brightest pixel after matching": 2048.782429613321
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 1,
+   "job": "trip_groups",
+   "setup": "mkl_only",
+   "whole_run": 2.604913805999786,
+   "seconds": {
+    "read files": 0.5711655400000382,
+    "analysis": 1.1211873770002967
+   },
+   "answer": {
+    "spread within groups": 36302981.875006974,
+    "rounds": 3
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 1,
+   "job": "solar_farm",
+   "setup": "stock",
+   "whole_run": 29.786479856999904,
+   "seconds": {
+    "read files": 0.41258973300000434,
+    "analysis": 27.7184890970002
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 1,
+   "job": "trip_groups",
+   "setup": "intel",
+   "whole_run": 2.6566876019996926,
+   "seconds": {
+    "read files": 0.5301852689999578,
+    "analysis": 1.272959539999647
+   },
+   "answer": {
+    "spread within groups": 36302981.875006974,
+    "rounds": 3
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 1,
+   "job": "bike_trips",
+   "setup": "intel",
+   "whole_run": 6.046362891000172,
+   "seconds": {
+    "read files": 0.6547426530000848,
+    "analysis": 4.3196487440000055
+   },
+   "answer": {
+    "trips": 316107,
+    "R squared": 0.5021369177993084,
+    "electric bike, % change in trip time": -25.372887698272816,
+    "member, % change in trip time": -21.945594868714423
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 1,
+   "job": "solar_farm",
+   "setup": "numba",
+   "whole_run": 29.493074994999915,
+   "seconds": {
+    "read files": 0.4351131009998426,
+    "analysis": 27.163483060999624
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 1,
+   "job": "bike_trips",
+   "setup": "mkl_only",
+   "whole_run": 5.358010945000387,
+   "seconds": {
+    "read files": 0.6126141889999417,
+    "analysis": 3.671056767999744
+   },
+   "answer": {
+    "trips": 316107,
+    "R squared": 0.5021369177993082,
+    "electric bike, % change in trip time": -25.37288769827285,
+    "member, % change in trip time": -21.945594868714323
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 1,
+   "job": "webb_image",
+   "setup": "stock",
+   "whole_run": 1.2995001379999849,
+   "seconds": {
+    "read files": 0.019673156999942876,
+    "analysis": 0.8157038849999481
+   },
+   "answer": {
+    "f770w, brightest pixel after matching": 409.96549063409174,
+    "f1000w, brightest pixel after matching": 2048.7824296133203
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 1,
+   "job": "trip_groups",
+   "setup": "stock",
+   "whole_run": 2.5984580690001167,
+   "seconds": {
+    "read files": 0.5645568360000652,
+    "analysis": 1.1440034719998948
+   },
+   "answer": {
+    "spread within groups": 36302981.875006974,
+    "rounds": 3
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 1,
+   "job": "bike_trips",
+   "setup": "stock",
+   "whole_run": 9.914491789000294,
+   "seconds": {
+    "read files": 0.5718433570000343,
+    "analysis": 8.23594939700024
+   },
+   "answer": {
+    "trips": 316107,
+    "R squared": 0.5021369177993082,
+    "electric bike, % change in trip time": -25.372887698272596,
+    "member, % change in trip time": -21.945594868714345
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 1,
+   "job": "solar_farm",
+   "setup": "intel",
+   "whole_run": 27.825056566000058,
+   "seconds": {
+    "read files": 0.5000333670000146,
+    "analysis": 25.487526997999794
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 1,
+   "job": "webb_image",
+   "setup": "mkl_only",
+   "whole_run": 1.3117774560000726,
+   "seconds": {
+    "read files": 0.019504529000187176,
+    "analysis": 0.8338552420000269
+   },
+   "answer": {
+    "f770w, brightest pixel after matching": 409.96549063409174,
+    "f1000w, brightest pixel after matching": 2048.7824296133203
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 1,
+   "job": "solar_farm",
+   "setup": "mkl_only",
+   "whole_run": 29.8201002400001,
+   "seconds": {
+    "read files": 0.4323754230003942,
+    "analysis": 27.724178576999748
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 2,
+   "job": "bike_trips",
+   "setup": "stock",
+   "whole_run": 9.367097366000053,
+   "seconds": {
+    "read files": 0.5390601799999786,
+    "analysis": 7.833841922000374
+   },
+   "answer": {
+    "trips": 316107,
+    "R squared": 0.5021369177993082,
+    "electric bike, % change in trip time": -25.372887698272596,
+    "member, % change in trip time": -21.945594868714345
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 2,
+   "job": "trip_groups",
+   "setup": "intel",
+   "whole_run": 2.759976973999983,
+   "seconds": {
+    "read files": 0.5521001060001254,
+    "analysis": 1.2974357190000774
+   },
+   "answer": {
+    "spread within groups": 36302981.875006974,
+    "rounds": 3
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 2,
+   "job": "bike_trips",
+   "setup": "mkl_only",
+   "whole_run": 4.973223246999623,
+   "seconds": {
+    "read files": 0.5600842270000612,
+    "analysis": 3.4191886390003674
+   },
+   "answer": {
+    "trips": 316107,
+    "R squared": 0.5021369177993082,
+    "electric bike, % change in trip time": -25.372887698272784,
+    "member, % change in trip time": -21.945594868714423
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 2,
+   "job": "solar_farm",
+   "setup": "mkl_only",
+   "whole_run": 30.307960544000252,
+   "seconds": {
+    "read files": 0.43122054900004514,
+    "analysis": 28.193624079000074
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 2,
+   "job": "solar_farm",
+   "setup": "intel",
+   "whole_run": 21.86615354300011,
+   "seconds": {
+    "read files": 0.44107308799993916,
+    "analysis": 19.781204570000227
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 2,
+   "job": "webb_image",
+   "setup": "stock",
+   "whole_run": 1.294405851999727,
+   "seconds": {
+    "read files": 0.019479361999856337,
+    "analysis": 0.8257972000001246
+   },
+   "answer": {
+    "f770w, brightest pixel after matching": 409.96549063409174,
+    "f1000w, brightest pixel after matching": 2048.7824296133203
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 2,
+   "job": "trip_groups",
+   "setup": "stock",
+   "whole_run": 2.584636041000067,
+   "seconds": {
+    "read files": 0.5599257420003596,
+    "analysis": 1.0924437210001088
+   },
+   "answer": {
+    "spread within groups": 36302981.875006974,
+    "rounds": 3
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 2,
+   "job": "bike_trips",
+   "setup": "intel",
+   "whole_run": 4.909534852999968,
+   "seconds": {
+    "read files": 0.5444572759997754,
+    "analysis": 3.3504850539998188
+   },
+   "answer": {
+    "trips": 316107,
+    "R squared": 0.5021369177993082,
+    "electric bike, % change in trip time": -25.372887698272727,
+    "member, % change in trip time": -21.945594868714412
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 2,
+   "job": "solar_farm",
+   "setup": "stock",
+   "whole_run": 30.934635530999913,
+   "seconds": {
+    "read files": 0.4177912660002221,
+    "analysis": 28.859039154999664
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 2,
+   "job": "solar_farm",
+   "setup": "numba",
+   "whole_run": 27.80410188399992,
+   "seconds": {
+    "read files": 0.4403890029998365,
+    "analysis": 25.51847577699982
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 2,
+   "job": "webb_image",
+   "setup": "mkl_only",
+   "whole_run": 1.310491175000152,
+   "seconds": {
+    "read files": 0.018964968999625853,
+    "analysis": 0.8395554089997859
+   },
+   "answer": {
+    "f770w, brightest pixel after matching": 409.96549063409174,
+    "f1000w, brightest pixel after matching": 2048.7824296133203
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 2,
+   "job": "trip_groups",
+   "setup": "mkl_only",
+   "whole_run": 2.6195601099998385,
+   "seconds": {
+    "read files": 0.5558545479998429,
+    "analysis": 1.150860284999908
+   },
+   "answer": {
+    "spread within groups": 36302981.875006974,
+    "rounds": 3
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 2,
+   "job": "webb_image",
+   "setup": "intel",
+   "whole_run": 1.1016982319997624,
+   "seconds": {
+    "read files": 0.02110292399993341,
+    "analysis": 0.6155903980002222
+   },
+   "answer": {
+    "f770w, brightest pixel after matching": 409.9654906340919,
+    "f1000w, brightest pixel after matching": 2048.782429613321
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 3,
+   "job": "webb_image",
+   "setup": "intel",
+   "whole_run": 1.1113680159996875,
+   "seconds": {
+    "read files": 0.02049190500019904,
+    "analysis": 0.6289589560001332
+   },
+   "answer": {
+    "f770w, brightest pixel after matching": 409.9654906340919,
+    "f1000w, brightest pixel after matching": 2048.782429613321
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 3,
+   "job": "trip_groups",
+   "setup": "mkl_only",
+   "whole_run": 2.569590002000041,
+   "seconds": {
+    "read files": 0.548420365000311,
+    "analysis": 1.1383536260000255
+   },
+   "answer": {
+    "spread within groups": 36302981.875006974,
+    "rounds": 3
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 3,
+   "job": "trip_groups",
+   "setup": "intel",
+   "whole_run": 2.7184795440002745,
+   "seconds": {
+    "read files": 0.5485116040003959,
+    "analysis": 1.289806968999983
+   },
+   "answer": {
+    "spread within groups": 36302981.875006974,
+    "rounds": 3
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 3,
+   "job": "trip_groups",
+   "setup": "stock",
+   "whole_run": 2.5230342159998145,
+   "seconds": {
+    "read files": 0.554129082000145,
+    "analysis": 1.0631063079999876
+   },
+   "answer": {
+    "spread within groups": 36302981.875006974,
+    "rounds": 3
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 3,
+   "job": "bike_trips",
+   "setup": "stock",
+   "whole_run": 9.346948576999694,
+   "seconds": {
+    "read files": 0.527885040000001,
+    "analysis": 7.841156710999712
+   },
+   "answer": {
+    "trips": 316107,
+    "R squared": 0.5021369177993082,
+    "electric bike, % change in trip time": -25.372887698272596,
+    "member, % change in trip time": -21.945594868714345
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 3,
+   "job": "solar_farm",
+   "setup": "intel",
+   "whole_run": 21.997878420000234,
+   "seconds": {
+    "read files": 0.452527678000024,
+    "analysis": 19.911470697999903
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 3,
+   "job": "webb_image",
+   "setup": "mkl_only",
+   "whole_run": 1.3143850719998227,
+   "seconds": {
+    "read files": 0.01919242799976928,
+    "analysis": 0.8357787629997802
+   },
+   "answer": {
+    "f770w, brightest pixel after matching": 409.96549063409174,
+    "f1000w, brightest pixel after matching": 2048.7824296133203
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 3,
+   "job": "bike_trips",
+   "setup": "intel",
+   "whole_run": 4.946377447000032,
+   "seconds": {
+    "read files": 0.5599628820000362,
+    "analysis": 3.3983440269998937
+   },
+   "answer": {
+    "trips": 316107,
+    "R squared": 0.5021369177993082,
+    "electric bike, % change in trip time": -25.372887698272805,
+    "member, % change in trip time": -21.945594868714437
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 3,
+   "job": "webb_image",
+   "setup": "stock",
+   "whole_run": 1.2411990810001043,
+   "seconds": {
+    "read files": 0.019052844000270852,
+    "analysis": 0.7826075739999396
+   },
+   "answer": {
+    "f770w, brightest pixel after matching": 409.96549063409174,
+    "f1000w, brightest pixel after matching": 2048.7824296133203
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 3,
+   "job": "bike_trips",
+   "setup": "mkl_only",
+   "whole_run": 4.843987412000388,
+   "seconds": {
+    "read files": 0.5335785800002668,
+    "analysis": 3.3353874559998076
+   },
+   "answer": {
+    "trips": 316107,
+    "R squared": 0.5021369177993082,
+    "electric bike, % change in trip time": -25.37288769827285,
+    "member, % change in trip time": -21.945594868714323
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 3,
+   "job": "solar_farm",
+   "setup": "stock",
+   "whole_run": 31.43913972600012,
+   "seconds": {
+    "read files": 0.4107085900000129,
+    "analysis": 29.324094926999805
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 3,
+   "job": "solar_farm",
+   "setup": "numba",
+   "whole_run": 27.993558349000068,
+   "seconds": {
+    "read files": 0.4177600499997425,
+    "analysis": 25.74335178299998
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 3,
+   "job": "solar_farm",
+   "setup": "mkl_only",
+   "whole_run": 35.85587295100004,
+   "seconds": {
+    "read files": 0.4280356760000359,
+    "analysis": 33.81110423799964
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 4,
+   "job": "solar_farm",
+   "setup": "numba",
+   "whole_run": 33.20457746500006,
+   "seconds": {
+    "read files": 0.5072568559999127,
+    "analysis": 30.642674160000297
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 4,
+   "job": "solar_farm",
+   "setup": "stock",
+   "whole_run": 33.36812304899968,
+   "seconds": {
+    "read files": 0.4349093539999558,
+    "analysis": 31.08079088700015
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 4,
+   "job": "webb_image",
+   "setup": "stock",
+   "whole_run": 1.2964477049999914,
+   "seconds": {
+    "read files": 0.01905149700041875,
+    "analysis": 0.8332845059999272
+   },
+   "answer": {
+    "f770w, brightest pixel after matching": 409.96549063409174,
+    "f1000w, brightest pixel after matching": 2048.7824296133203
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 4,
+   "job": "solar_farm",
+   "setup": "mkl_only",
+   "whole_run": 30.616747660999863,
+   "seconds": {
+    "read files": 0.41106803100001343,
+    "analysis": 28.518226328999845
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 4,
+   "job": "solar_farm",
+   "setup": "intel",
+   "whole_run": 21.859824564000064,
+   "seconds": {
+    "read files": 0.48496953899984874,
+    "analysis": 19.557786836000105
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 4,
+   "job": "bike_trips",
+   "setup": "mkl_only",
+   "whole_run": 4.904846774999896,
+   "seconds": {
+    "read files": 0.5371227240002554,
+    "analysis": 3.3808400339999025
+   },
+   "answer": {
+    "trips": 316107,
+    "R squared": 0.5021369177993082,
+    "electric bike, % change in trip time": -25.37288769827285,
+    "member, % change in trip time": -21.945594868714323
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 4,
+   "job": "webb_image",
+   "setup": "intel",
+   "whole_run": 1.0983965789996546,
+   "seconds": {
+    "read files": 0.020434818000012456,
+    "analysis": 0.619860104000054
+   },
+   "answer": {
+    "f770w, brightest pixel after matching": 409.9654906340919,
+    "f1000w, brightest pixel after matching": 2048.782429613321
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 4,
+   "job": "trip_groups",
+   "setup": "intel",
+   "whole_run": 2.741190258000188,
+   "seconds": {
+    "read files": 0.5421521820003363,
+    "analysis": 1.287637843000084
+   },
+   "answer": {
+    "spread within groups": 36302981.875006974,
+    "rounds": 3
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 4,
+   "job": "bike_trips",
+   "setup": "intel",
+   "whole_run": 5.005686031000096,
+   "seconds": {
+    "read files": 0.5551894579998589,
+    "analysis": 3.4603404339995905
+   },
+   "answer": {
+    "trips": 316107,
+    "R squared": 0.5021369177993082,
+    "electric bike, % change in trip time": -25.372887698272805,
+    "member, % change in trip time": -21.945594868714437
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 4,
+   "job": "webb_image",
+   "setup": "mkl_only",
+   "whole_run": 1.296289545000036,
+   "seconds": {
+    "read files": 0.019373980999716878,
+    "analysis": 0.8272666160000881
+   },
+   "answer": {
+    "f770w, brightest pixel after matching": 409.96549063409174,
+    "f1000w, brightest pixel after matching": 2048.7824296133203
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 4,
+   "job": "trip_groups",
+   "setup": "mkl_only",
+   "whole_run": 2.572629452000001,
+   "seconds": {
+    "read files": 0.5454716589997588,
+    "analysis": 1.1448100499997054
+   },
+   "answer": {
+    "spread within groups": 36302981.875006974,
+    "rounds": 3
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 4,
+   "job": "bike_trips",
+   "setup": "stock",
+   "whole_run": 9.554061086999809,
+   "seconds": {
+    "read files": 0.5615857129996584,
+    "analysis": 8.012115848999656
+   },
+   "answer": {
+    "trips": 316107,
+    "R squared": 0.5021369177993082,
+    "electric bike, % change in trip time": -25.372887698272596,
+    "member, % change in trip time": -21.945594868714345
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 4,
+   "job": "trip_groups",
+   "setup": "stock",
+   "whole_run": 2.5167650479997974,
+   "seconds": {
+    "read files": 0.563365832999807,
+    "analysis": 1.0814740179998807
+   },
+   "answer": {
+    "spread within groups": 36302981.875006974,
+    "rounds": 3
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 5,
+   "job": "webb_image",
+   "setup": "stock",
+   "whole_run": 1.5642209120001098,
+   "seconds": {
+    "read files": 0.01836444400032633,
+    "analysis": 1.0029700919999414
+   },
+   "answer": {
+    "f770w, brightest pixel after matching": 409.96549063409174,
+    "f1000w, brightest pixel after matching": 2048.7824296133203
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 5,
+   "job": "solar_farm",
+   "setup": "mkl_only",
+   "whole_run": 34.1394092380001,
+   "seconds": {
+    "read files": 0.4130845009999575,
+    "analysis": 32.101701245000186
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 5,
+   "job": "bike_trips",
+   "setup": "stock",
+   "whole_run": 9.255301694000082,
+   "seconds": {
+    "read files": 0.5501405480003996,
+    "analysis": 7.745718310000029
+   },
+   "answer": {
+    "trips": 316107,
+    "R squared": 0.5021369177993082,
+    "electric bike, % change in trip time": -25.372887698272596,
+    "member, % change in trip time": -21.945594868714345
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 5,
+   "job": "trip_groups",
+   "setup": "mkl_only",
+   "whole_run": 2.5736643949999234,
+   "seconds": {
+    "read files": 0.5681462510001438,
+    "analysis": 1.1040884349999942
+   },
+   "answer": {
+    "spread within groups": 36302981.875006974,
+    "rounds": 3
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 5,
+   "job": "trip_groups",
+   "setup": "stock",
+   "whole_run": 3.051837398999851,
+   "seconds": {
+    "read files": 0.5583133830000406,
+    "analysis": 1.4717919099998653
+   },
+   "answer": {
+    "spread within groups": 36302981.875006974,
+    "rounds": 3
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 5,
+   "job": "solar_farm",
+   "setup": "stock",
+   "whole_run": 29.21879047700031,
+   "seconds": {
+    "read files": 0.4235222430002068,
+    "analysis": 27.13374501499993
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 5,
+   "job": "webb_image",
+   "setup": "intel",
+   "whole_run": 1.1148765180000737,
+   "seconds": {
+    "read files": 0.020853834999797982,
+    "analysis": 0.619163915000172
+   },
+   "answer": {
+    "f770w, brightest pixel after matching": 409.9654906340919,
+    "f1000w, brightest pixel after matching": 2048.782429613321
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 5,
+   "job": "trip_groups",
+   "setup": "intel",
+   "whole_run": 3.0088315500001954,
+   "seconds": {
+    "read files": 0.5388118240002768,
+    "analysis": 1.5349917860003188
+   },
+   "answer": {
+    "spread within groups": 36302981.875006974,
+    "rounds": 3
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 5,
+   "job": "solar_farm",
+   "setup": "numba",
+   "whole_run": 26.128224529999898,
+   "seconds": {
+    "read files": 0.41949706800005515,
+    "analysis": 23.975123147999966
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "openblas"
+   ]
+  },
+  {
+   "round": 5,
+   "job": "bike_trips",
+   "setup": "intel",
+   "whole_run": 4.837669973999709,
+   "seconds": {
+    "read files": 0.5266677909999089,
+    "analysis": 3.341511592000188
+   },
+   "answer": {
+    "trips": 316107,
+    "R squared": 0.5021369177993082,
+    "electric bike, % change in trip time": -25.372887698272727,
+    "member, % change in trip time": -21.945594868714412
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 5,
+   "job": "bike_trips",
+   "setup": "mkl_only",
+   "whole_run": 4.846462026000154,
+   "seconds": {
+    "read files": 0.5594661669997549,
+    "analysis": 3.3301070140000775
+   },
+   "answer": {
+    "trips": 316107,
+    "R squared": 0.5021369177993082,
+    "electric bike, % change in trip time": -25.372887698272862,
+    "member, % change in trip time": -21.9455948687144
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 5,
+   "job": "solar_farm",
+   "setup": "intel",
+   "whole_run": 21.901695826999912,
+   "seconds": {
+    "read files": 0.4094541009999375,
+    "analysis": 19.78942182899982
+   },
+   "answer": {
+    "output change, % per year": -0.7206494931575085
+   },
+   "blas": [
+    "mkl"
+   ]
+  },
+  {
+   "round": 5,
+   "job": "webb_image",
+   "setup": "mkl_only",
+   "whole_run": 1.2812394950001362,
+   "seconds": {
+    "read files": 0.019090885999958118,
+    "analysis": 0.8134961249998014
+   },
+   "answer": {
+    "f770w, brightest pixel after matching": 409.96549063409174,
+    "f1000w, brightest pixel after matching": 2048.7824296133203
+   },
+   "blas": [
+    "mkl"
+   ]
+  }
+ ]
+}

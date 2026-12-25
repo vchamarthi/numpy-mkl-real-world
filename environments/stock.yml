@@ -1,0 +1,23 @@
+# NumPy as conda-forge ships it by default, with OpenBLAS.
+name: numpy-stock
+channels: [conda-forge, nodefaults]
+dependencies:
+  - python=3.12
+  - numpy=2.5.5
+  - scipy=1.18.1
+  - libblas=3.11.0=*openblas   # the math library: OpenBLAS
+  - pandas=3.1.2
+  - pvlib-python=0.16.2
+  - numba=0.68.1
+  - statsmodels=0.15.0
+  - scikit-learn=1.10.0
+  - astropy-base=8.0.3
+  # needed by RdTools, which is only on PyPI
+  - arch-py=9.0.0
+  - h5py
+  - matplotlib-base
+  - plotly
+  - py-xgboost-cpu=2.1.4
+  - pip
+  - pip:
+      - rdtools==3.2.1
