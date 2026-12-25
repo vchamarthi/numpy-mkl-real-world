@@ -1,12 +1,14 @@
 """Draws results/chart.svg from the results of compare.py.
 
-    python chart.py results/4-core.json
+    python results/chart.py results/4-core.json
 """
 import json
 import statistics
 import sys
 from pathlib import Path
-from compare import JOBS
+
+JOBS = {"solar_farm": "Solar farm wear", "bike_trips": "Bike trip regression",
+        "webb_image": "Webb telescope images", "trip_groups": "Trip grouping (control)"}
 
 INK, QUIET, STOCK, INTEL, PAPER = "#1f1f1e", "#5f5e5a", "#b4b2a9", "#2a78d6", "#ffffff"
 source = Path(sys.argv[1])

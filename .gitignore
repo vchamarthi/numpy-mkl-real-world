@@ -1,3 +1,4 @@
 data/
+results/my-*
 __pycache__/
 *.part

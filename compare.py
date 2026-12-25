@@ -105,7 +105,7 @@ def main():
     order = [(j, s) for j in a.jobs for s in SETUPS if s != "numba" or j == "solar_farm"]
     for job, setup in order:                                   # one untimed pass, to load files into memory
         run(pythons[SETUPS[setup][1]], setup, job, a.cores)
-    name = a.name or f"{info['cores_used']}-core"
+    name = a.name or f"my-{info['cores_used']}-core"
     (HERE / "results").mkdir(exist_ok=True)
     for n in range(1, a.rounds + 1):
         random.Random(n).shuffle(order)
