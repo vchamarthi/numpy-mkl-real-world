@@ -50,5 +50,3 @@ machine with an Intel Xeon. Results from other machines are welcome in the issue
 
 More: [full results](results/4-core.md), [on a single core](results/1-core.md), and
 [how it was measured, limits and data credits](METHOD.md).
-
-**Disclosure:** I contribute code to `mkl_fft`, `mkl_random` and `mkl_umath`, the Intel packages tested here.
